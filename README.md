@@ -14,12 +14,12 @@ The repository contains six Jupyter notebooks, one for each experimental dataset
 
 | Notebook | Dataset | Data type |
 |---|---|---|
-| `FairFace.ipynb` | FairFace | Image |
-| `UTKFace.ipynb` | UTKFace | Image |
-| `ACS_Income.ipynb` | ACS Income | Tabular |
-| `Adult.ipynb` | Adult | Tabular |
-| `COMPAS.ipynb` | COMPAS | Tabular |
-| `CivilComments.ipynb` | CivilComments | Text |
+| `fairFace_SCT.ipynb` | FairFace | Image |
+| `UTKFace_SCT.ipynb` | UTKFace | Image |
+| `ACSIncome_SCT.ipynb` | ACS Income | Tabular |
+| `adult_SCT.ipynb` | Adult | Tabular |
+| `compas_SCT.ipynb` | COMPAS | Tabular |
+| `CivilComments_SCT.ipynb` | CivilComments | Text |
 
 The notebooks include:
 - Dataset loading and preprocessing.
