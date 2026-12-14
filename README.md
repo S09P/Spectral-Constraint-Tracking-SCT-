@@ -43,13 +43,7 @@ The remaining datasets (FairFace, UTKFace, ACS Income, and CivilComments) must b
 
 After downloading a dataset, place it in an appropriate local directory. The corresponding notebook contains a designated cell where you can specify the dataset directory.
 
-For example:
-
-```python
-DATASET_DIR = "/path/to/your/dataset"
-```
-
-Update this path to match your local directory before running the notebook. The required directory structure and file paths should follow the loading instructions in the respective notebook.
+Update the path to match your local directory before running the notebook. The required directory structure and file paths should follow the loading instructions in the respective notebook.
 
 
 ## Running the Experiments
