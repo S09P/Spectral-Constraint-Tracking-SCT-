@@ -72,9 +72,3 @@ For reproducibility, please ensure that:
 
 The generated plots and evaluation results can be compared with the corresponding figures and results reported in the paper.
 
-
-## Notes
-
-- The repository is intended to provide the complete experimental code for the six benchmark datasets considered in the paper.
-- Large datasets are not redistributed through this repository; please obtain them from the sources referenced in the paper.
-- The Adult and COMPAS notebooks use the preprocessed dataset versions provided in the repository.
